@@ -1,5 +1,6 @@
 ## Hi there 👋
-aaa
+🌱 I’m currently learning GitHub
+🔭 I’m currently working on a website to help students find their first job
 
 <!--
 **dimi-hue/dimi-hue** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
